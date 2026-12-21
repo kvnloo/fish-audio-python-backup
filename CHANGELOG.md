@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.1](https://github.com/fishaudio/fish-audio-python/compare/fish-audio-sdk-v1.20.0...fish-audio-sdk-v1.20.1) (2026-12-21)
+
+
+### Documentation
+
+* correct the note on a repeated knowledge source update ([#309](https://github.com/fishaudio/fish-audio-python/issues/309)) ([33a2bd3](https://github.com/fishaudio/fish-audio-python/commit/33a2bd32d942a69aee45f96755bd866a7bb4d337))
+
 ## [1.20.0](https://github.com/fishaudio/fish-audio-python/compare/fish-audio-sdk-v1.19.0...fish-audio-sdk-v1.20.0) (2026-12-21)
 
 
